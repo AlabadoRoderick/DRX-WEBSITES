@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DRX – Pilot & PC Rents (single-page Django site)
 
 ## Install and run on Windows (Python 3.12 or newer)
@@ -69,3 +70,6 @@ Set these environment variables in the Vercel project: SECRET_KEY, AUTO_MIGRATE=
 DJANGO_SUPERUSER_USERNAME, DJANGO_SUPERUSER_PASSWORD, and DATABASE_URL (a Postgres database,
 for example Neon from the Vercel Marketplace). Uploaded profile pictures are stored in that database.
 Add your own domain later under Project > Settings > Domains, and list it in EXTRA_HOSTS.
+=======
+# DRX-WEBSITES
+>>>>>>> 805c07412148b307e5092dd323893c6629ed01d3
